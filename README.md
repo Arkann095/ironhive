@@ -8,6 +8,7 @@
 - Filament 5
 - Tailwind CSS
 - MySQL
+- Alpine.js (для мелкой интерактивности, идёт с Livewire)
 
 ## Установка
 
