@@ -36,10 +36,10 @@
 
 ## Запуск
 
-php artisan serve
-npm run dev (если нужна горячая перезагрузка)
-php artisan queue:work (для очередей)
-php artisan schedule:work (для планировщика)
+php artisan serve  
+npm run dev (если нужна горячая перезагрузка)  
+php artisan queue:work (для очередей)  
+php artisan schedule:work (для планировщика)  
 
 ## Админ
 
